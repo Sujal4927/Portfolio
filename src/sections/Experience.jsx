@@ -75,7 +75,7 @@ const Experience = () => {
                     <span className="text-sm text-primary font-medium ">{exp.period}</span>
                     <h3 className="text-xl font-semibold mt-2">{exp.role}</h3>
                     <p className="text-muted-foreground">{exp.company}</p>
-                    <div className="flex justify-center items-center gap-1 justify-start md:justify-end">
+                    <div className="flex items-center gap-1 justify-start md:justify-end">
                       <MapPin className="w-4 h-4 text-primary" />
                       <p className="text-sm text-muted-foreground">{exp.location}</p>
                     </div>
